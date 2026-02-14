@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="chrome Test(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="TestClasses.VerifyUserCandAddFundTOAccount">
+        <methods>
+          <include name="verifyUserCanLogin"/>
+          <include name="verifyUserCanOpenFundPage"/>
+          <include name="aftermethod"/>
+          <include name="afterclass"/>
+          <include name="VerifyUserCanParticularAmount"/>
+          <include name="beforemethod"/>
+          <include name="beforeclass"/>
+        </methods>
+      </class> <!-- TestClasses.VerifyUserCandAddFundTOAccount -->
+    </classes>
+  </test> <!-- chrome Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
